@@ -66,13 +66,5 @@
     "lint": "eslint .",
     "test": "npm run lint && npm run check:format && npm run check:generated && npm run build:native && node --test bindings/node/binding_test.js test/parser.test.js test/regressions.test.js && tree-sitter test",
     "test:wasm": "npm run build:wasm && node --test test/wasm.test.js"
-  },
-  "overrides": {
-    "eslint@^10.16.0": {
-      "minimatch": "11.0.10"
-    },
-    "@eslint/config-array@0.23.5": {
-      "minimatch": "11.0.10"
-    }
   }
 }
